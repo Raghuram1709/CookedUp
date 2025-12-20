@@ -1,0 +1,317 @@
+
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0px 4px 20px #572866 , 0px 4px 20px #8f529b;
+    padding-bottom: 9px;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background: linear-gradient(135deg,
+        #000000 1%,
+        #ac91c0 10%, 
+        #a776ba 20%, 
+        #8f529b 40%, 
+        #743680 60%, 
+        #572866 95%);
+}
+
+
+.navbar-mobile {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-center {
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-center img {
+    height:70px;
+    width:100%;
+    box-shadow: 3px 5px 5px #000000;
+}
+
+.mobile-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0rem 1rem;
+    align-items: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 1.5px solid #000000;
+    border-radius: 40px;
+    padding: 4px 8px;
+    width:350px;
+    box-shadow: 0 2px 4px rgb(255, 255, 255);
+    transition: box-shadow 0.3s ease-in-out;
+    
+}
+
+input::placeholder {
+    color: #000000;
+    font-size: 1.2rem;
+}
+
+.search-bar:focus-within {
+    box-shadow: 0px 0 8px #ffffff;
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 40px;
+    background: transparent;
+    color: black;    
+}
+
+.search-bar .sButn {
+    background-color: #572866;
+    border: 1px solid black;
+    border-radius: 50%;
+    padding: 9px;
+    cursor: pointer;
+    color: #f0e6ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.search-bar .sButn:focus-within {
+    background-color: #000000;
+    color: #f0e6ff;
+}
+
+.Butn {
+    background-color: transparent;
+    border: none;
+    font-size: 1.7rem;
+    padding: 0.8rem 0  1.5rem 0;
+    color: #f0e6ff;
+}
+
+.Butn:hover {
+    cursor: pointer;
+}
+
+
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(86, 40, 102, 0.2);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(50px); 
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+    transform: translateX(100%);
+    transition: transform 0.4s ease-in-out;
+    overflow-y: auto;
+}
+
+.mobile-menu.open {
+    transform: translateX(0);
+    
+}
+
+.mobile-menu.closed {
+    transform: translateX(100%);
+}
+
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.169);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 998;
+    pointer-events: none;
+}
+
+.menu-overlay.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+}
+
+.slide-menu-header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+}
+
+.mobile-menu .cat-cus-items {
+    width: 100%;
+    padding:0.8rem 0 0.5rem 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #f0e6ff;
+    text-shadow: 0px 0px 3px rgb(0, 0, 0);
+    /* transition: text-shadow 0.3s ease-in-out; */
+}
+
+
+.cat-cus-items:hover {
+    text-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    transition: text-shadow 0.3s ease-in-out;
+}
+
+.items:hover {
+    cursor: pointer;
+}
+
+.items {
+    padding: 1rem 0 0.2rem 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.dropdown-list {
+    max-height: calc(45px * 7);
+    overflow-y: auto;
+    scrollbar-color: #f70303 transparent;
+}
+
+/* * Tablet design (768px to 1023px)
+*/
+@media (min-width: 768px) and (max-width: 1204px) {
+    .navbar-mobile,.navbar-desktop {
+        display: none;
+    }
+
+    .navbar-tablet {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+        padding: 1rem;
+    }
+
+    .logo img {
+        box-shadow: 3px 5px 5px #000000;
+        height: 65px;
+        width: auto;
+        max-width: 270px;
+        
+    }
+
+    .search-bar {
+        height: 55px;
+        width:350px;
+    }
+
+    .navbar {
+        padding-bottom: 0;
+    }
+
+    .search-bar input {
+        font-size: 1.09rem;
+    }
+
+    .search-bar .sButn {
+        font-size: 25px;
+    }
+    
+    .mobile-menu .cat-cus-items {
+        font-size: 1.3rem;
+    }
+    
+    .mobile-menu {
+        width: 50%;
+    }
+}
+
+/*
+* Desktop design (1024px and above)
+*/
+@media (min-width: 1204px) {
+    .navbar-mobile, .navbar-tablet {
+        display: none;
+    }
+    .navbar-desktop {
+        display: flex;
+        gap: 2rem;
+        padding: 15px 15px 0 15px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo img {
+        height: 70px;
+        width: auto;
+        max-width: 300px;
+        box-shadow: 0px 4px 10px black;
+    }
+
+    .menu-items {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropdown-list {
+        position: absolute;
+        top: 90%;
+        left:-20px;
+        z-index: 1000;
+        background: rgba(86, 40, 102, 0.2);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(50px); 
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        border-radius: 15px;
+        max-height: calc(45px * 7);
+        overflow-y: auto;
+        scrollbar-width: none;
+        padding: 0 10px;
+    }
+
+    .dropdown-list {
+        animation: fadeIn 0.4s ease-in;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-5px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .cat-cus-items {
+        text-shadow: 0px 0px 3px rgb(255, 255, 255);
+        padding: 5px;
+        font-size: 1.5rem;
+        display: flex;
+        justify-content: center;
+        font-weight: bold;
+        cursor: pointer;
+        transition: text-shadow 0.3s ease-in-out;
+    }
+}

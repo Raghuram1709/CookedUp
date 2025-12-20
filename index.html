@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/tab.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CookedUp</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat:wght@400;700&family=Open+Sans&family=Poppins&family=Lato&family=Playfair+Display&family=Roboto&family=Roboto+Slab&family=Raleway&family=Bebas+Neue&family=Pacifico&family=Oswald&family=Source+Code+Pro&display=swap" rel="stylesheet">
+  </head>
+  <style>
+    *{
+      padding: 0;
+      margin:0;
+      box-sizing: border-box;
+      font-family: 'Lato', sans-serif;
+      
+    }
+    body {
+    background: linear-gradient(135deg,
+        #000000 0%,
+        #ac91c0 0.09%, 
+        #a776ba 20%, 
+        #8f529b 40%, 
+        #743680 60%, 
+        #572866 75%, 
+        #2b103c 85%,
+        #000000 100%);
+    min-height: 100vh;
+    background-attachment: fixed;
+    position: relative;
+    }
+    body::after{
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      /* background: radial-gradient(circle to bottom, #ac91c0, #572866, #2b103c); */
+      background: radial-gradient(circle , rgba(255, 255, 255, 0.08) 10%, transparent 70%);
+      filter: blur(60px);
+    }
+
+
+  </style>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
