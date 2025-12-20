@@ -1,6 +1,6 @@
 import useMealbyId from "../hooks/useMealbyId";
 import RecipeCard from "./RecipeCard";
-import "../styles/Mostsearched.css";
+import "../styles/MostSearched.css";
 
 export const MealFetcher = ({ id, mode = "limited" }) => {
   const { meal, loading } = useMealbyId(id);
