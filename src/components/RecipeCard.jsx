@@ -1,6 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import "../styles/recipeCard.css";
+import "../styles/recipecard.css";
 import { FavoriteStar, LikeButton } from "./FavoriteIcons";
 
 const RecipeCard = ({ meals,  isMost = false, showFull = true }) => {
