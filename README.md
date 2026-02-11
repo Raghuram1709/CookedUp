@@ -17,7 +17,10 @@ Tech Stack
   Icons: FontAwesome
 
 --------------------------------------
+Website link:
+https://cooked-up.vercel.app
 
+---------------------------------------
 ScreenShots
 
 <img width="1204" height="849" alt="image" src="https://github.com/user-attachments/assets/cf73a3f1-6a2a-4c1b-9230-0f4e3b95679f" />
